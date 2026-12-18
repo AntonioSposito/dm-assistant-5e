@@ -1,5 +1,18 @@
 # Session journal
 
+## Session 0
+
+- **Date:** 2026-11-21
+- **Present:** Lena, Marco, Sofia
+- **Summary:** Session zero. The players created Aria, an Elf Druid guide looking for her missing mentor; Bren, a Dwarf Fighter and former soldier who owes money to a Thornbury merchant; and Corwin, a Halfling Rogue whose brother joined a smuggling crew. The table agreed on the brutal critical hits house rule.
+- **Key events:** characters created at level 3; brutal critical hits adopted
+- **NPCs met:** none
+- **Places visited:** none
+- **Loot:** none
+- **Rules decisions:** brutal critical hits: roll the damage dice once and add their maximum, replacing Critical Hits [F00 p.16]
+- **Threads opened and closed:** none
+- **`[INVENTED]` elements to canonize:** none
+
 ## Session 1
 
 - **Date:** 2026-11-28

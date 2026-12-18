@@ -4,9 +4,10 @@
 A unit passes if it contains a citation such as [F02 p.47] or [F01 §Session 3],
 the [INVENTED] marker, or the phrase "Not in loaded sources".
 Headings, code blocks, table headers and rules are not checked.
+With --registry, every cited ID must also be listed in 00_sources.md.
 
-Usage: check_citations.py FILE   (use - for standard input)
-Exit codes: 0 every unit cited, 1 uncited units found, 2 usage or read error.
+Usage: check_citations.py FILE [--registry 00_sources.md]   (use - for standard input)
+Exit codes: 0 every unit cited, 1 uncited units or unknown IDs, 2 usage or read error.
 Standard library only, no network, no writes.
 """
 import argparse
@@ -66,12 +67,23 @@ def uncited(text):
     return [(n, t) for n, t in units(text.splitlines()) if not CITED.search(t)]
 
 
+def registry_ids(registry_text):
+    return set(re.findall(r"^\s*\|\s*(F\d{2})\s*\|", registry_text, re.M))
+
+
+def unknown_ids(text, known):
+    """Return (line_number, id) for each citation of a source not in the registry."""
+    return [(n, i) for n, line in enumerate(text.splitlines(), 1)
+            for i in re.findall(r"\[(F\d{2})\b", line) if i not in known]
+
+
 def main():
     # Windows consoles default to a legacy code page: always write UTF-8
     sys.stdout.reconfigure(encoding="utf-8")
     sys.stderr.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("file", help="text to check, or - for standard input")
+    parser.add_argument("--registry", help="00_sources.md: also flag citations of unregistered IDs")
     args = parser.parse_args()
     try:
         if args.file == "-":
@@ -79,16 +91,30 @@ def main():
         else:
             with open(args.file, encoding="utf-8") as f:
                 text = f.read()
+        known = None
+        if args.registry:
+            with open(args.registry, encoding="utf-8") as f:
+                known = registry_ids(f.read())
     except OSError as e:
         print(f"error: {e}", file=sys.stderr)
+        return 2
+    if known is not None and not known:
+        print(f"error: no source IDs found in {args.registry}", file=sys.stderr)
         return 2
     missing = uncited(text)
     for number, unit in missing:
         print(f"{args.file}:{number}: no citation: {unit[:120]}")
+    unknown = unknown_ids(text, known) if known is not None else []
+    for number, source_id in unknown:
+        print(f"{args.file}:{number}: {source_id} is not in the registry")
     if missing:
         print(f"{len(missing)} unit(s) without [Fxx ...] or [INVENTED]")
+    if unknown:
+        print(f"{len(unknown)} citation(s) of unregistered sources")
+    if missing or unknown:
         return 1
-    print("OK: every paragraph, list item and table row is cited")
+    print("OK: every paragraph, list item and table row is cited"
+          + (", every cited source is registered" if known is not None else ""))
     return 0
 
 

@@ -245,7 +245,7 @@ Questioni aperte:
 - Disponibilità di pypdf (scelta per `extract_pdf.py`) nell’ambiente di claude.ai.
 - Limite di dimensione dei file di conoscenza di un Progetto Claude: verificare prima di fissare come dividere l’SRD.
 - Nome definitivo del repo e del marketplace (proposta: `dm-assistant-5e`).
-- Se `dm-table` debba eseguire `check_citations.py` sempre o solo su richiesta, per non rallentare le risposte al tavolo.
+- Deciso: `dm-table` esegue `check_citations.py` solo su richiesta del DM o per output lunghi; la build copia lo script anche in `dm-table`.
 
 Ordine di lavoro in Claude Code:
 

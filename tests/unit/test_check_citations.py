@@ -43,6 +43,13 @@ class CheckCitations(unittest.TestCase):
     def test_marker_lookalikes_do_not_count(self):
         self.assertEqual(self.lines("Text [F2 p.1]\n\nText [source]\n"), [1, 3])
 
+    def test_unknown_ids_against_registry(self):
+        registry = "| ID | Type |\n| --- | --- |\n| F00 | PDF |\n| F01 | Notes |\n| F02 | PDF |\n"
+        known = cc.registry_ids(registry)
+        self.assertEqual(known, {"F00", "F01", "F02"})
+        text = "Rennick lies. [F02 p.7]\n\nMira owes. [F04 §Session 1] [F01 §Session 1]\n"
+        self.assertEqual(cc.unknown_ids(text, known), [(3, "F04")])
+
 
 if __name__ == "__main__":
     unittest.main()

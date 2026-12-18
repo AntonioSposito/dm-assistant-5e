@@ -54,11 +54,11 @@ Follow `references/patch-format.md`. In short:
 Follow `references/player-recap-style.md`. Then verify with the scripts. This loop is mandatory: never hand over a recap that has not passed both checks.
 
 1. Write the draft from the journal entry and the public part of the campaign files. Cite each paragraph, usually `[F01 §Session N]`.
-2. Save the draft as `recap_draft.md` in the working folder. Save there too the campaign files as updated in step 2, copying their content to files if they are not on disk.
+2. Save the draft as `recap_draft.md` in the working folder. Save there too `00_sources.md` and the campaign files as updated in step 2, copying their content to files if they are not on disk.
 3. Run both checks:
 
    ```bash
-   python scripts/check_citations.py recap_draft.md
+   python scripts/check_citations.py recap_draft.md --registry 00_sources.md
    python scripts/check_leaks.py recap_draft.md 02_npcs.md 03_places_factions.md 04_plots_secrets.md 05_journal.md
    ```
 
