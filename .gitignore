@@ -1,0 +1,4 @@
+# User material never enters the repo: campaigns, purchased PDFs, converted sources, web copies
+campaigns/
+sources/
+*.[pP][dD][fF]
