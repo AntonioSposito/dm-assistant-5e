@@ -14,7 +14,7 @@ Claude cannot rewrite the files of a Claude Project by itself: the DM downloads 
    - 05_journal.md: + Session 3
    ```
 
-3. **Each changed file in full**, in its own code block or as a downloadable file, with the file name as title. Unchanged files are not repeated.
+3. **Each changed file in full**, in its own code block or as a downloadable file, with the file name as title. Unchanged files are not repeated. When the files are on disk (Claude Code, a local folder), edit them in place instead: the change list is then the whole output.
 
 ## Rules
 

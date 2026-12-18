@@ -251,9 +251,9 @@ Ordine di lavoro in Claude Code:
 
 - [x] Creare il repo, esportare questa specifica in `docs/SPEC.md` e scrivere un `CLAUDE.md` che la indica come riferimento
 - [x] Scrivere `shared/grounding-rules.md` e i template (`00_sources.md`, `project_instructions.md`, file di campagna)
-- [ ] Sviluppare `dm-recap` con `check_leaks.py` e `check_citations.py` (il compito difficile) e iterare finché passa i test
-- [ ] Sviluppare `dm-sources` con `extract_pdf.py` e `register_source.py`; convertire l’SRD 5.2.1 in `srd/`
-- [ ] Sviluppare `dm-prep` e `dm-table`
+- [x] Sviluppare `dm-recap` con `check_leaks.py` e `check_citations.py` (il compito difficile) e iterare finché passa i test
+- [x] Sviluppare `dm-sources` con `extract_pdf.py` e `register_source.py`; convertire l’SRD 5.2.1 in `srd/`
+- [x] Sviluppare `dm-prep` e `dm-table`
 - [ ] Scrivere i test di attivazione e i casi Given/When/Then; misurare i criteri di successo
 - [ ] Configurare le GitHub Actions (build, validate, release) e `marketplace.json`
 - [ ] Scrivere README, NOTICE, SECURITY.md, la one-shot dimostrativa; prima release 0.1.0

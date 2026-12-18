@@ -2,3 +2,6 @@
 campaigns/
 sources/
 *.[pP][dD][fF]
+
+# Build output
+dist/

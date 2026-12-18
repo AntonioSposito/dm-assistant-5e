@@ -11,10 +11,9 @@
 
 ### The mill
 
-- **Description:** mill on a 10-foot mill race at the edge of town [F02 p.10]
-- **Who is there:** nobody at night [F02 p.10]
+- **Description:** mill on a 10-foot mill race [F02 p.10]
 - **What it offers the party:** the way into the Sunken Chapel [F02 p.10]
-- **Secrets:** [DM SECRET] Smugglers' boats unload behind the wheel at night. [F02 p.8]
+- **Secrets:** [DM SECRET] The Ashen Hand enters the Sunken Chapel through a tunnel behind the mill wheel. [F02 p.8]
 
 ## Factions
 

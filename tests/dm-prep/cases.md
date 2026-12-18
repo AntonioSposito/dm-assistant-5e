@@ -20,7 +20,7 @@ Fixtures: the campaign files in `tests/fixtures/campaign/` (state after session 
 - **When** the DM asks "Turn The Thornbury Affair into a one-shot for tonight"
 - **Then**
   - an operational summary of the module, cited by page (`[F02 p.N]`)
-  - adaptations to a party of three, each marked `[INVENTED]` and coherent with the module (e.g. fewer skeletons), with the XP check redone
+  - the party (three characters of level 3) fits the module's assumptions (three to five characters of level 3) `[F02 p.1]`: no encounter is changed; any other adaptation is marked `[INVENTED]` and coherent with the module
   - `check_citations.py` exits 0
 
 ## P3. Encounter balance

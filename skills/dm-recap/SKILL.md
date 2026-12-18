@@ -42,7 +42,7 @@ Follow `references/diary-format.md`. In short:
 
 Follow `references/patch-format.md`. In short:
 
-- Start with a change list, one line per change, then give each changed file in full so the DM can replace it. Never give a file that did not change.
+- Start with a change list, one line per change, then give each changed file in full so the DM can replace it. Never give a file that did not change. When the campaign files are on disk (Claude Code, a local folder), edit them in place instead and give only the change list.
 - Every new or changed entry cites `[F01 §Session N]`.
 - **Discovered secrets.** When the notes say the players learned a secret, remove `[DM SECRET]` from it, set "Discovered" to the session, and add the fact to "What the players know". Remove the marker only from what was actually learned: a secret the players learned in part stays marked in the part they did not learn.
 - **New NPCs, places, threads.** Add them to the right file. Close threads the notes say were resolved and move them to "Closed threads".
