@@ -92,6 +92,9 @@ def find_leaks(player_text, secrets, public_words, public_phrases):
 
 
 def main():
+    # Windows consoles default to a legacy code page: always write UTF-8
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.stderr.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("player_text", help="text meant for players")
     parser.add_argument("campaign_files", nargs="+", help="files with [DM SECRET] lines")

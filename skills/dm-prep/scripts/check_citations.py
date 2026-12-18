@@ -67,6 +67,9 @@ def uncited(text):
 
 
 def main():
+    # Windows consoles default to a legacy code page: always write UTF-8
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.stderr.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("file", help="text to check, or - for standard input")
     args = parser.parse_args()

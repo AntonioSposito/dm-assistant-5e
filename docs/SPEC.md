@@ -142,7 +142,7 @@ Le due garanzie principali, citazioni e assenza di spoiler, sono verificate da c
 
 Dettagli aperti:
 
-- `extract_pdf.py`: libreria da scegliere (pypdf o pdfplumber), da verificare nell’ambiente di esecuzione codice di claude.ai.
+- `extract_pdf.py`: deciso pypdf (segue l’ordine delle colonne, legge segnalibri e numeri di pagina). Lo script estrae, marca le pagine e divide per segnalibri; Claude ritocca solo dove serve (stat block, `[DM SECRET]`, scansione injection). Da verificare la disponibilità di pypdf nell’ambiente di claude.ai.
 - `check_leaks.py`: la corrispondenza esatta non basta per le parafrasi. Prima versione con nomi propri e frasi chiave; valutare dopo i test se serve altro.
 - Il budget degli incontri si calcola con codice, ma le soglie XP si leggono dall’SRD (F00) e si citano, non si codificano nello script.
 
@@ -242,7 +242,7 @@ Lo sviluppo prosegue in Claude Code, partendo da questa specifica esportata come
 
 Questioni aperte:
 
-- Libreria per `extract_pdf.py` (pypdf o pdfplumber) e disponibilità nell’ambiente di claude.ai.
+- Disponibilità di pypdf (scelta per `extract_pdf.py`) nell’ambiente di claude.ai.
 - Limite di dimensione dei file di conoscenza di un Progetto Claude: verificare prima di fissare come dividere l’SRD.
 - Nome definitivo del repo e del marketplace (proposta: `dm-assistant-5e`).
 - Se `dm-table` debba eseguire `check_citations.py` sempre o solo su richiesta, per non rallentare le risposte al tavolo.
