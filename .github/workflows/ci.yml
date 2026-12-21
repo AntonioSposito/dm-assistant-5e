@@ -1,0 +1,55 @@
+# Build and validate: on every push to main and every pull request, and before each release.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install pypdf (used by extract_pdf.py and its tests)
+        run: pip install pypdf==7.4.1
+
+      - name: Build the skills
+        run: python .github/scripts/build.py
+
+      - name: Check the committed build is up to date
+        run: |
+          if [ -n "$(git status --porcelain -- plugins)" ]; then
+            git status --short -- plugins
+            echo "plugins/ is out of date: run python .github/scripts/build.py and commit the result"
+            exit 1
+          fi
+
+      - name: Validate the marketplace and the skills
+        run: python .github/scripts/validate.py
+
+      - name: Validate the skills with skills-ref
+        run: |
+          pip install "git+https://github.com/agentskills/agentskills.git#subdirectory=skills-ref"
+          for skill in plugins/dm-assistant-5e/skills/*/; do
+            skills-ref validate "$skill"
+          done
+
+      - name: Run the unit tests
+        run: python -m unittest discover -s tests/unit
+
+      - name: Check that no user material is in the repo
+        run: |
+          if git ls-files | grep -iE '\.pdf$|^campaigns/|(^|/)sources/'; then
+            echo "PDFs, campaigns and converted sources must never be committed"
+            exit 1
+          fi

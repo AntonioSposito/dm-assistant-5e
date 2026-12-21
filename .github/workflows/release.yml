@@ -1,0 +1,55 @@
+# Release: push a tag vX.Y.Z. Runs CI, then attaches one zip per skill and their SHA-256 sums.
+name: Release
+
+on:
+  push:
+    tags: ["v*.*.*"]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    uses: ./.github/workflows/ci.yml
+
+  release:
+    needs: checks
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check the tag matches every version
+        run: python .github/scripts/validate.py --version "${GITHUB_REF_NAME#v}"
+
+      - name: Package one zip per skill
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          mkdir dist
+          cd plugins/dm-assistant-5e/skills
+          for dir in */; do
+            skill="${dir%/}"
+            zip -rqX "../../../dist/$skill-$version.zip" "$skill" -x '*/__pycache__/*'
+          done
+          cd ../../../dist
+          sha256sum *.zip > SHA256SUMS
+
+      - name: Take the release notes from CHANGELOG.md
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          awk -v v="$version" '/^## /{p = index($0, "[" v "]") > 0; next} p' CHANGELOG.md > notes.md
+          if [ ! -s notes.md ]; then
+            echo "CHANGELOG.md has no section for $version"
+            exit 1
+          fi
+          printf '\n### SHA-256\n\n```\n%s\n```\n' "$(cat dist/SHA256SUMS)" >> notes.md
+
+      - name: Create the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/* --title "$GITHUB_REF_NAME" --notes-file notes.md

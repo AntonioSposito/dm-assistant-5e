@@ -170,7 +170,7 @@ dm-assistant-5e/
 
 Pipeline GitHub Actions:
 
-1. **Build.** Inserisce `shared/grounding-rules.md` in testa a ogni `SKILL.md`; copia gli script condivisi (`check_citations.py`) nelle skill che li usano.
+1. **Build.** Inserisce `shared/grounding-rules.md` in testa a ogni `SKILL.md`; copia gli script condivisi (`check_citations.py`) nelle skill che li usano. Deciso: l’output va in `plugins/dm-assistant-5e/skills/` ed è committato, perché il marketplace installa il plugin da lì; la CI fallisce se non è aggiornato.
 2. **Validate.** `skills-ref validate` su ogni skill; test unitari degli script; controllo che nessun PDF entri nel repo.
 3. **Release.** Uno zip per skill allegato alla GitHub Release; versione SemVer in `metadata.version` e in `marketplace.json`; `CHANGELOG.md` aggiornato.
 
@@ -255,5 +255,5 @@ Ordine di lavoro in Claude Code:
 - [x] Sviluppare `dm-sources` con `extract_pdf.py` e `register_source.py`; convertire l’SRD 5.2.1 in `srd/`
 - [x] Sviluppare `dm-prep` e `dm-table`
 - [x] Scrivere i test di attivazione e i casi Given/When/Then; misurare i criteri di successo
-- [ ] Configurare le GitHub Actions (build, validate, release) e `marketplace.json`
+- [x] Configurare le GitHub Actions (build, validate, release) e `marketplace.json`
 - [ ] Scrivere README, NOTICE, SECURITY.md, la one-shot dimostrativa; prima release 0.1.0

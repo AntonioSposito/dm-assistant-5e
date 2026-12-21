@@ -3,5 +3,5 @@ campaigns/
 sources/
 *.[pP][dD][fF]
 
-# Build output
+# Release zips (the built skills in plugins/ are committed)
 dist/

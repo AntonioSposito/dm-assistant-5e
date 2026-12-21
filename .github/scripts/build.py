@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""Build the installable skills into dist/.
+"""Build the installable skills into plugins/dm-assistant-5e/skills/.
 
-For each skill in skills/:
-  - copy the folder to dist/<skill>/ (without __pycache__);
+The output is committed: the marketplace installs the plugin from it, and CI fails
+if it is not up to date. For each skill in skills/:
+  - copy the folder to <out>/<skill>/ (without __pycache__);
   - insert shared/grounding-rules.md into SKILL.md, right after its first # heading
     (or after the frontmatter if there is none);
   - copy every scripts/NAME.py that SKILL.md mentions but the skill lacks, from the
     one skill that has it (e.g. check_citations.py from dm-prep).
 
-Usage: python .github/scripts/build.py [--out dist]
+Usage: python .github/scripts/build.py [--out plugins/dm-assistant-5e/skills]
 Exit codes: 0 built, 1 a skill is malformed or a mentioned script exists nowhere.
 Standard library only, no network; writes only inside the output folder.
 """
@@ -49,7 +50,7 @@ def build(out):
         shutil.copytree(skill, target, ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
         text = (skill / "SKILL.md").read_text(encoding="utf-8")
         try:
-            (target / "SKILL.md").write_text(insert_rules(text, rules), encoding="utf-8")
+            (target / "SKILL.md").write_text(insert_rules(text, rules), encoding="utf-8", newline="\n")
         except ValueError as e:
             errors.append(f"{skill.name}: {e}")
             continue
@@ -71,7 +72,7 @@ def build(out):
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--out", default=str(ROOT / "dist"))
+    parser.add_argument("--out", default=str(ROOT / "plugins/dm-assistant-5e/skills"))
     errors = build(pathlib.Path(parser.parse_args().out))
     for e in errors:
         print(f"error: {e}", file=sys.stderr)
