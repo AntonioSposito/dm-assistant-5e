@@ -242,7 +242,7 @@ Lo sviluppo prosegue in Claude Code, partendo da questa specifica esportata come
 
 Questioni aperte:
 
-- Disponibilità di pypdf (scelta per `extract_pdf.py`) nell’ambiente di claude.ai.
+- Deciso: pypdf è disponibile nell’ambiente di claude.ai; un PDF di 13 pagine allegato alla chat è stato importato da `dm-sources` con citazioni per pagina (prova del 2026-12-21).
 - Deciso: l’SRD diviso in 14 file per capitolo entra nella conoscenza di un Progetto Claude e le citazioni funzionano (prova di primo uso, 2026-12-21).
 - Deciso: repo e marketplace si chiamano `dm-assistant-5e`; repo pubblico `AntonioSposito/dm-assistant-5e`.
 - Deciso: `dm-table` esegue `check_citations.py` solo su richiesta del DM o per output lunghi; la build copia lo script anche in `dm-table`.

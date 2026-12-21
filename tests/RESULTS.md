@@ -92,3 +92,5 @@ Friction found and fixed:
 - The F00 row pointed to `srd/`, a folder that does not exist in a Project. It now names the files (`system-reference-document-5-2-1-*.md`).
 
 Limit: the tester knew the project. A run by a DM who has never seen it is still to do.
+
+PDF import in claude.ai: `import pypdf` works in the code execution environment. A 13-page test PDF with bookmarks (built from the Thornbury fixture), attached to a chat in the Project, was imported by dm-sources as F03, type PDF, priority 2, cited by page (`[F03 p.11]`), with the markdown copy and the updated registry returned for upload.
