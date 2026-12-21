@@ -5,7 +5,7 @@ license: MIT
 compatibility: Needs code execution with Python 3 (standard library only) to compute encounter budgets and run the citation check. Reads the campaign files and sources of a Claude Project or of a local folder.
 metadata:
   author: Antonio Sposito
-  version: 0.1.1
+  version: 0.1.2
   category: tabletop-rpg
   tags: game-master, session-prep, encounter-balance, 5e-compatible
 ---

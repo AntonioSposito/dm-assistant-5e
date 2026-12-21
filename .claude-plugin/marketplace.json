@@ -9,7 +9,7 @@
       "name": "dm-assistant-5e",
       "source": "./plugins/dm-assistant-5e",
       "description": "Four skills for game masters of 5E compatible campaigns: import sources (dm-sources), prepare sessions (dm-prep), answer at the table (dm-table), turn session notes into canon and player recaps (dm-recap). Every answer cites your sources.",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "category": "tabletop-rpg",
       "tags": ["game-master", "tabletop-rpg", "5e-compatible"]
     }

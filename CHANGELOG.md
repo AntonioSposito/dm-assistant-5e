@@ -2,6 +2,14 @@
 
 All notable changes to this project are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.1.2] - 2026-12-21
+
+Clearer choice between the Claude app and Claude Code.
+
+- README: "Choose where to play" table, a quick start for the Claude app and one for Claude Code, an Update section.
+- Campaign starter kit: `START-HERE.txt` also explains the Claude Code setup (campaign folder with `CLAUDE.md`).
+- No change to the skills' behavior.
+
 ## [0.1.1] - 2026-12-21
 
 Easier setup in the Claude app.
