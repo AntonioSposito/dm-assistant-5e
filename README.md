@@ -63,6 +63,22 @@ The campaign itself lives in a Claude Project (or a folder): a few markdown file
 
 The skills follow the open [Agent Skills](https://agentskills.io) format. Copy the folders in [`plugins/dm-assistant-5e/skills/`](plugins/dm-assistant-5e/skills) into your agent's skills directory. The scripts need Python 3; `extract_pdf.py` also needs `pip install pypdf`.
 
+## Update
+
+Installed skills do not update themselves. Each [release](https://github.com/AntonioSposito/dm-assistant-5e/releases) lists what changed in its notes.
+
+- **Claude apps:** download the new skill zips, delete the old skills (**Plugins**, or **Customize > Skills**), then upload the new ones. Your Projects and campaign files are not touched.
+- **Claude Code:** update the catalog, update the plugin, then restart Claude Code:
+
+  ```
+  claude plugin marketplace update dm-assistant-5e
+  claude plugin update dm-assistant-5e@dm-assistant-5e
+  ```
+
+- **Other agents:** replace the skill folders with the new ones.
+
+The campaign starter kit is only for new campaigns: an existing Project keeps its files.
+
 ## Set up a campaign
 
 The `campaign-starter` zip of each release holds steps 2 to 4 ready to use. By hand:
