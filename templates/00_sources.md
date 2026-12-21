@@ -8,5 +8,5 @@ Only the sources listed here may be used and cited. dm-sources adds new rows (`r
 
 | ID | Type | Title | File / URL | Edition | Acquired | SHA-256 | Priority |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| F00 | PDF | System Reference Document 5.2.1 | `srd/` | 2024 | 2026-12-18 | 8974902d109d6e63672d7c490bde9ccf052410503d9cfa768237154fbc5e3d87 | 4 |
+| F00 | PDF | System Reference Document 5.2.1 | `system-reference-document-5-2-1-*.md` | 2024 | 2026-12-18 | 8974902d109d6e63672d7c490bde9ccf052410503d9cfa768237154fbc5e3d87 | 4 |
 | F01 | Notes | Session journal | `05_journal.md` | — | YYYY-MM-DD | — | 1 |

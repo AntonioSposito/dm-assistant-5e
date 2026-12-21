@@ -11,6 +11,26 @@ The four skills follow the life of a campaign:
 3. **Run the table** (`dm-table`). Ask during play and get a short answer you can read on a phone: a rule with its page, a stat block, a quick NPC, a name, some loot. Invented content is marked `[INVENTED]` and listed for later.
 4. **Recap** (`dm-recap`). Paste your session notes, even messy or dictated, and get the journal entry, the updates to your campaign files and a recap for the players. A check makes sure no `[DM SECRET]` reaches the player recap.
 
+### See it
+
+On the demo one-shot, in a Claude Project:
+
+**Import a source.** The module is registered as F02 and the skill hands back the updated registry.
+
+![dm-sources registers the demo module as F02](docs/images/01-sources.png)
+
+**Prepare.** Encounters are checked against the XP budget; the prep stays private because it holds the DM's secrets.
+
+![dm-prep prepares The Silent Mill](docs/images/02-prep.png)
+
+**At the table.** A compact stat block, cited by page, plus what the module says about this NPC.
+
+![dm-table answers with the Goblin Boss stat block](docs/images/03-table.png)
+
+**Recap.** Messy notes become a spoiler-free player recap, a journal entry and updated campaign files. What the notes leave open is flagged and asked, never invented.
+
+![dm-recap turns session notes into a recap](docs/images/04-recap.png)
+
 The campaign itself lives in a Claude Project (or a folder): a few markdown files for the party, NPCs, places, plots and secrets, and the session journal. The skills read them; they change only when you upload the patches the skills propose.
 
 ## Install
@@ -44,7 +64,7 @@ The skills follow the open [Agent Skills](https://agentskills.io) format. Copy t
 
 [`examples/the-silent-mill.md`](examples/the-silent-mill.md) is a short one-shot for four level 1 characters that uses only the SRD. Upload it to the Project with the SRD, then try:
 
-- "Import the-silent-mill.md as a homebrew source, priority 2."
+- "Import the-silent-mill.md as a homebrew source, priority 2." Then replace `00_sources.md` in the Project with the file the skill gives back, so the other skills can cite the module.
 - "Prepare The Silent Mill for my four level 1 players: outline, encounters checked against the budget."
 - "Stats of the Goblin Boss?" and "Quick name for the Willow Inn's innkeeper."
 - Paste [`examples/session-notes.md`](examples/session-notes.md): "Here are my notes from session 1, make the recap."

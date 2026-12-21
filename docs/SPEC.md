@@ -123,7 +123,7 @@ Registro `00_sources.md` (specifica completa in `dm-sources/references/source-re
 | ID | F00 | F00 riservato all’SRD; note di sessione = F01 |
 | Tipo | PDF / Web / Note |  |
 | Titolo | System Reference Document 5.2.1 |  |
-| File / URL | `srd/` |  |
+| File / URL | `system-reference-document-5-2-1-*.md` |  |
 | Edizione | 2024 | 2014 o 2024 |
 | Acquisita il | 2026-12-18 |  |
 | SHA-256 | … | del file originale o della copia web |
@@ -256,4 +256,4 @@ Ordine di lavoro in Claude Code:
 - [x] Sviluppare `dm-prep` e `dm-table`
 - [x] Scrivere i test di attivazione e i casi Given/When/Then; misurare i criteri di successo
 - [x] Configurare le GitHub Actions (build, validate, release) e `marketplace.json`
-- [ ] Scrivere README, NOTICE, SECURITY.md, la one-shot dimostrativa; prima release 0.1.0 (documenti e one-shot fatti; restano screenshot, prova di primo uso e release)
+- [ ] Scrivere README, NOTICE, SECURITY.md, la one-shot dimostrativa; prima release 0.1.0 (documenti, one-shot, screenshot e prova di primo uso fatti; resta la release)
