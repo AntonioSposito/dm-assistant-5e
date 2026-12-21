@@ -19,6 +19,8 @@ import zipfile
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 START = """DM Assistant 5E - campaign starter {version}
 
+In the Claude app:
+
 1. Install the four skills (dm-sources, dm-prep, dm-table, dm-recap) in the Claude app:
    Plugins > Add > Upload plugin, once for each skill zip of the release.
 2. Create a Claude Project for your campaign. Open project-instructions.txt,
@@ -28,6 +30,11 @@ START = """DM Assistant 5E - campaign starter {version}
 Then add your own books and pages: "Import this PDF as a source", or several at
 once: "Import these sources: ...". After each import, replace 00_sources.md in
 the Project with the one Claude gives back.
+
+In Claude Code instead: install the plugin (see the README), copy the files of
+project-files/ into a folder for the campaign, copy project-instructions.txt
+there as CLAUDE.md, and open Claude Code in that folder. Files are updated in
+place, nothing to upload.
 
 The SRD files are licensed under CC-BY-4.0: see NOTICE.
 """

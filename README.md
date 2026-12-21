@@ -2,16 +2,44 @@
 
 Skills that help a game master run a 5E compatible campaign with Claude, grounded in the game master's own books and notes. Every answer cites the page or section it comes from, says "Not in loaded sources" instead of guessing, and keeps secrets out of what the players read.
 
-## Quick start
+## Choose where to play
 
-In the Claude app (claude.ai or desktop), about ten minutes:
+The skills are the same in both places. What changes is where the campaign lives.
+
+| | Claude app (claude.ai, desktop) | Claude Code |
+| --- | --- | --- |
+| A campaign is | a Claude Project | a folder on your computer |
+| At the table | also from your phone | only on your computer |
+| Files the skills change (registry, campaign files) | Claude gives them back, you upload them to the Project | written directly in the folder |
+| Best for | most game masters | those comfortable with a terminal or the desktop app's Code tab |
+
+The two do not sync: keep each campaign in one place only.
+
+## Quick start: Claude app
+
+About ten minutes:
 
 1. From the [latest release](https://github.com/AntonioSposito/dm-assistant-5e/releases/latest), download the four skill zips and `campaign-starter`.
 2. Turn on code execution (**Settings > Capabilities**), then upload each skill zip: **Plugins > Add > Upload plugin**.
 3. Create a Claude Project. Paste `project-instructions.txt` from the starter kit into the Project instructions, then upload all the files in its `project-files/` folder at once.
 4. Add your books and pages in one request: "Import these sources: [attach PDFs, paste URLs]." Replace `00_sources.md` in the Project with the one Claude gives back.
 
-That's it: prepare a session, ask at the table, paste your notes after the game. The rest of this page explains each step.
+## Quick start: Claude Code
+
+1. Install the plugin, in a terminal:
+
+   ```
+   claude plugin marketplace add AntonioSposito/dm-assistant-5e
+   claude plugin install dm-assistant-5e@dm-assistant-5e
+   ```
+
+2. Download `campaign-starter` from the [latest release](https://github.com/AntonioSposito/dm-assistant-5e/releases/latest) and unzip it. Make a folder for the campaign, copy into it the files of `project-files/`, and copy `project-instructions.txt` as `CLAUDE.md`, with your campaign's name in place of `CAMPAIGN NAME`.
+3. Open Claude Code in that folder: `claude` in a terminal, or the desktop app's Code tab.
+4. Put your PDFs in the folder and ask: "Import these sources: book.pdf, https://...". The registry is updated in place.
+
+If you also uploaded the skills to the Claude app, they sync to Claude Code too and you get each skill twice. To use only the plugin in a campaign folder, add `.claude/settings.local.json` with `{"syncClaudeAiPlugins": false, "syncClaudeAiSkills": false}`.
+
+Then, in either place: prepare a session, ask at the table, paste your notes after the game. The rest of this page explains each step.
 
 ## What it does
 
@@ -81,9 +109,9 @@ The campaign starter kit is only for new campaigns: an existing Project keeps it
 
 ## Set up a campaign
 
-The `campaign-starter` zip of each release holds steps 2 to 4 ready to use. By hand:
+The `campaign-starter` zip of each release holds steps 2 to 4 ready to use. By hand, in the Claude app (in Claude Code, the same files go in the campaign folder and the instructions in `CLAUDE.md`):
 
-1. Create a Claude Project for the campaign (or a folder, in Claude Code).
+1. Create a Claude Project for the campaign.
 2. Paste the text of [`templates/project_instructions.md`](templates/project_instructions.md) into the Project instructions, with your campaign's name.
 3. Upload the campaign files from [`templates/`](templates): `00_bible.md`, `00_sources.md`, `01_party.md` to `06_house_rules.md`. Fill them in, in any language, or let the skills fill them over time.
 4. Load the SRD as source F00: upload the files in [`srd/`](srd) to the Project. The registry template already lists it.
