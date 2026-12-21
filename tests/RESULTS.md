@@ -94,3 +94,5 @@ Friction found and fixed:
 Limit: the tester knew the project. A run by a DM who has never seen it is still to do.
 
 PDF import in claude.ai: `import pypdf` works in the code execution environment. A 13-page test PDF with bookmarks (built from the Thornbury fixture), attached to a chat in the Project, was imported by dm-sources as F03, type PDF, priority 2, cited by page (`[F03 p.11]`), with the markdown copy and the updated registry returned for upload.
+
+Claude Code install from the marketplace: `claude plugin marketplace add AntonioSposito/dm-assistant-5e` and `claude plugin install dm-assistant-5e@dm-assistant-5e` worked. In a folder with the campaign files and synced claude.ai plugins turned off, "Stats of the Goblin Boss?" loaded `dm-assistant-5e:dm-table` and returned the full SRD stat block cited `[F00 p.290]`. The demo module was not in the registry, so the skill named it without citing it and suggested registering it with dm-sources, as the grounding rules require.
