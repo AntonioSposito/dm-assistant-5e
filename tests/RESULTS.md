@@ -73,3 +73,22 @@ Each prompt repeated 3 times in a fresh folder; reruns after a fix are counted s
 - `run_activation.py`: a session stopped by a usage limit or an expired login counts as an error, not as "no skill"; tests added.
 
 Not measured: first use by a new user (needs the demo one-shot, step 8).
+
+## 2026-12-21: first use in the Claude app (step 8)
+
+The project author followed the README from scratch in claude.ai: uploaded the four release zips, created a Project with the instructions, the SRD, the campaign templates and the demo one-shot, then ran the four "Try it" prompts, one chat each. Screenshots are in `docs/images/`.
+
+| Step | Skill | Result |
+| --- | --- | --- |
+| Upload the four zips | — | pass, no error |
+| Import the one-shot as a homebrew source | dm-sources | pass: registered as F02, updated registry returned |
+| Prepare the one-shot | dm-prep | pass: XP budgets correct (200 Low, 100, 300 Moderate, 400 High if merged), DM secrets kept private |
+| Goblin Boss stat block | dm-table | pass: matches SRD p.290, cited |
+| Recap from the sample notes | dm-recap | pass: player recap, journal and campaign files; open points asked, not invented |
+
+Friction found and fixed:
+
+- The registry was not replaced in the Project after the import, so dm-prep could not cite F02. The README now says to replace `00_sources.md` with the file the skill returns.
+- The F00 row pointed to `srd/`, a folder that does not exist in a Project. It now names the files (`system-reference-document-5-2-1-*.md`).
+
+Limit: the tester knew the project. A run by a DM who has never seen it is still to do.
