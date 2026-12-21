@@ -2,6 +2,15 @@
 
 All notable changes to this project are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.1.1] - 2026-12-21
+
+Easier setup in the Claude app.
+
+- Release asset `campaign-starter-<version>.zip`: campaign templates and SRD in one folder to upload at once, the Project instructions to paste, setup steps and NOTICE.
+- `dm-sources` imports several sources in one request and returns a single updated `00_sources.md`.
+- README: Quick start in four steps, screenshots of the four skills.
+- Registry template: the SRD row names its files instead of a `srd/` folder, which a Project does not have.
+
 ## [0.1.0] - 2026-12-21
 
 First release.

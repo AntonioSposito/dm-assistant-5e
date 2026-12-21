@@ -2,6 +2,17 @@
 
 Skills that help a game master run a 5E compatible campaign with Claude, grounded in the game master's own books and notes. Every answer cites the page or section it comes from, says "Not in loaded sources" instead of guessing, and keeps secrets out of what the players read.
 
+## Quick start
+
+In the Claude app (claude.ai or desktop), about ten minutes:
+
+1. From the [latest release](https://github.com/AntonioSposito/dm-assistant-5e/releases/latest), download the four skill zips and `campaign-starter`.
+2. Turn on code execution (**Settings > Capabilities**), then upload each skill zip: **Plugins > Add > Upload plugin**.
+3. Create a Claude Project. Paste `project-instructions.txt` from the starter kit into the Project instructions, then upload all the files in its `project-files/` folder at once.
+4. Add your books and pages in one request: "Import these sources: [attach PDFs, paste URLs]." Replace `00_sources.md` in the Project with the one Claude gives back.
+
+That's it: prepare a session, ask at the table, paste your notes after the game. The rest of this page explains each step.
+
 ## What it does
 
 The four skills follow the life of a campaign:
@@ -53,6 +64,8 @@ The campaign itself lives in a Claude Project (or a folder): a few markdown file
 The skills follow the open [Agent Skills](https://agentskills.io) format. Copy the folders in [`plugins/dm-assistant-5e/skills/`](plugins/dm-assistant-5e/skills) into your agent's skills directory. The scripts need Python 3; `extract_pdf.py` also needs `pip install pypdf`.
 
 ## Set up a campaign
+
+The `campaign-starter` zip of each release holds steps 2 to 4 ready to use. By hand:
 
 1. Create a Claude Project for the campaign (or a folder, in Claude Code).
 2. Paste the text of [`templates/project_instructions.md`](templates/project_instructions.md) into the Project instructions, with your campaign's name.

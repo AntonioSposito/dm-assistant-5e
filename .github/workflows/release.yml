@@ -27,7 +27,7 @@ jobs:
       - name: Check the tag matches every version
         run: python .github/scripts/validate.py --version "${GITHUB_REF_NAME#v}"
 
-      - name: Package one zip per skill
+      - name: Package one zip per skill and the campaign starter kit
         run: |
           version="${GITHUB_REF_NAME#v}"
           mkdir dist
@@ -36,7 +36,9 @@ jobs:
             skill="${dir%/}"
             zip -rqX "../../../dist/$skill-$version.zip" "$skill" -x '*/__pycache__/*'
           done
-          cd ../../../dist
+          cd ../../..
+          python .github/scripts/starter.py "$version" --out dist
+          cd dist
           sha256sum *.zip > SHA256SUMS
 
       - name: Take the release notes from CHANGELOG.md
