@@ -10,7 +10,7 @@ The skills are the same in both places. What changes is where the campaign lives
 | --- | --- | --- |
 | A campaign is | a Claude Project | a folder on your computer |
 | At the table | also from your phone | only on your computer |
-| Files the skills change (registry, campaign files) | Claude gives them back, you upload them to the Project | written directly in the folder |
+| Files the skills change (registry, campaign files) | written to the Project where the app allows it, otherwise you upload what Claude gives back | written directly in the folder |
 | Best for | most game masters | those comfortable with a terminal or the desktop app's Code tab |
 
 The two do not sync: keep each campaign in one place only.
@@ -22,7 +22,7 @@ About ten minutes:
 1. From the [latest release](https://github.com/AntonioSposito/dm-assistant-5e/releases/latest), download the four skill zips and `campaign-starter`.
 2. Turn on code execution (**Settings > Capabilities**), then upload each skill zip: **Plugins > Add > Upload plugin**.
 3. Create a Claude Project. Paste `project-instructions.txt` from the starter kit into the Project instructions, then upload all the files in its `project-files/` folder at once.
-4. Add your books and pages in one request: "Import these sources: [attach PDFs, paste URLs]." Replace `00_sources.md` in the Project with the one Claude gives back.
+4. Add your books and pages in one request: "Import these sources: [attach PDFs, paste URLs]." Claude saves the imports and the new `00_sources.md` in the Project; if your app does not let it, upload what it gives back and replace `00_sources.md`.
 
 ## Quick start: Claude Code
 
@@ -70,7 +70,7 @@ On the demo one-shot, in a Claude Project:
 
 ![dm-recap turns session notes into a recap](docs/images/04-recap.png)
 
-The campaign itself lives in a Claude Project (or a folder): a few markdown files for the party, NPCs, places, plots and secrets, and the session journal. The skills read them; they change only when you upload the patches the skills propose.
+The campaign itself lives in a Claude Project (or a folder): a few markdown files for the party, NPCs, places, plots and secrets, and the session journal. The skills read them; only dm-sources and dm-recap change them, and say what they changed.
 
 ## Install
 
@@ -121,7 +121,7 @@ The `campaign-starter` zip of each release holds steps 2 to 4 ready to use. By h
 
 [`examples/the-silent-mill.md`](examples/the-silent-mill.md) is a short one-shot for four level 1 characters that uses only the SRD. Upload it to the Project with the SRD, then try:
 
-- "Import the-silent-mill.md as a homebrew source, priority 2." Then replace `00_sources.md` in the Project with the file the skill gives back, so the other skills can cite the module.
+- "Import the-silent-mill.md as a homebrew source, priority 2." Check that `00_sources.md` in the Project now lists it (if Claude could not save it there, replace the file with the one it gives back), so the other skills can cite the module.
 - "Prepare The Silent Mill for my four level 1 players: outline, encounters checked against the budget."
 - "Stats of the Goblin Boss?" and "Quick name for the Willow Inn's innkeeper."
 - Paste [`examples/session-notes.md`](examples/session-notes.md): "Here are my notes from session 1, make the recap."

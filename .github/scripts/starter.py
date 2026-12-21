@@ -28,8 +28,9 @@ In the Claude app:
 3. Upload every file in project-files/ to the Project files, all together.
 
 Then add your own books and pages: "Import this PDF as a source", or several at
-once: "Import these sources: ...". After each import, replace 00_sources.md in
-the Project with the one Claude gives back.
+once: "Import these sources: ...". If your Claude app lets Claude add files
+to the Project, it saves the imports and the new 00_sources.md there itself.
+Otherwise, upload what Claude gives back and replace 00_sources.md.
 
 In Claude Code instead: install the plugin (see the README), copy the files of
 project-files/ into a folder for the campaign, copy project-instructions.txt

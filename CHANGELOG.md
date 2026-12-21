@@ -2,6 +2,13 @@
 
 All notable changes to this project are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+Claude writes the campaign files itself where it can.
+
+- dm-sources and dm-recap write imports, `00_sources.md` and changed campaign files straight into the Claude Project when the app allows it, as they already did in a Claude Code folder, and list what changed. Downloading and uploading by hand is now only the fallback.
+- Project instructions template, campaign starter kit and README updated to match.
+
 ## [0.1.2] - 2026-12-21
 
 Clearer choice between the Claude app and Claude Code.

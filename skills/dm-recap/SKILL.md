@@ -1,6 +1,6 @@
 ---
 name: dm-recap
-description: Turns a game master's session notes, even messy, typed or dictated, into campaign canon for a 5E compatible campaign - a session journal entry, updated campaign files ready to upload, and a spoiler-free recap for the players verified by scripts. Use when the user says recap, session notes, session summary, journal entry, update the campaign files, canonize, or pastes notes after a game session. Do not use for preparing future sessions (dm-prep), rules questions or quick answers during play (dm-table), or importing PDFs and web pages (dm-sources).
+description: Turns a game master's session notes, even messy, typed or dictated, into campaign canon for a 5E compatible campaign - a session journal entry, updated campaign files, and a spoiler-free recap for the players verified by scripts. Use when the user says recap, session notes, session summary, journal entry, update the campaign files, canonize, or pastes notes after a game session. Do not use for preparing future sessions (dm-prep), rules questions or quick answers during play (dm-table), or importing PDFs and web pages (dm-sources).
 license: MIT
 compatibility: Needs code execution with Python 3 (standard library only) to run the check scripts. Reads the campaign files of a Claude Project or of a local folder.
 metadata:
@@ -42,7 +42,7 @@ Follow `references/diary-format.md`. In short:
 
 Follow `references/patch-format.md`. In short:
 
-- Start with a change list, one line per change, then give each changed file in full so the DM can replace it. Never give a file that did not change. When the campaign files are on disk (Claude Code, a local folder), edit them in place instead and give only the change list.
+- Start with a change list, one line per change. Then write each changed file where the campaign lives (the folder, or the Claude Project when the app lets Claude add files), replacing the old version. Only when Claude cannot write there, give each changed file in full so the DM can replace it. Never touch or give a file that did not change.
 - Every new or changed entry cites `[F01 §Session N]`.
 - **Discovered secrets.** When the notes say the players learned a secret, remove `[DM SECRET]` from it, set "Discovered" to the session, and add the fact to "What the players know". Remove the marker only from what was actually learned: a secret the players learned in part stays marked in the part they did not learn.
 - **New NPCs, places, threads.** Add them to the right file. Close threads the notes say were resolved and move them to "Closed threads".

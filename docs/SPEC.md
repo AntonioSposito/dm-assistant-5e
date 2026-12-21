@@ -36,7 +36,7 @@ Ogni campagna è un Progetto Claude che fa da memoria; le quattro skill sono il 
 
 *Diagram: Le skill leggono solo dal Progetto, alimentato da dm-sources e dm-recap (architettura · fonti, Progetto, quattro skill)*
 
-Solo `dm-sources` e `dm-recap` scrivono nel Progetto, sotto forma di file e patch che il DM carica a mano; `dm-prep` e `dm-table` leggono soltanto.
+Solo `dm-sources` e `dm-recap` scrivono nel Progetto: direttamente dove l’app lo permette, altrimenti come file che il DM carica a mano; `dm-prep` e `dm-table` leggono soltanto.
 
 File di conoscenza del Progetto (template in `templates/`):
 
@@ -243,6 +243,7 @@ Lo sviluppo prosegue in Claude Code, partendo da questa specifica esportata come
 Questioni aperte:
 
 - Deciso dopo la 0.1.0: per chi usa l’app, ogni release allega anche `campaign-starter-<versione>.zip` (template, SRD, istruzioni del Project, NOTICE) e `dm-sources` importa più fonti in una richiesta con un solo registro da ricaricare. Il caricamento dei file nel Project resta manuale: l’app non permette alle skill di modificarli.
+- Deciso dopo la 0.1.2, su informazione nuova (21/12/2026): l’app Claude ora permette a Claude di aggiungere e sostituire file nel Project (provato dal DM con un import in una cartella `imports/` e `00_sources.md` sostituito). `dm-sources` e `dm-recap` scrivono i file dove vive la campagna, Project o cartella, e dicono cosa hanno cambiato; il caricamento manuale resta solo come ripiego. Le istruzioni del Project restano manuali: Claude non può modificarle.
 
 - Deciso: pypdf è disponibile nell’ambiente di claude.ai; un PDF di 13 pagine allegato alla chat è stato importato da `dm-sources` con citazioni per pagina (prova del 2026-12-21).
 - Deciso: l’SRD diviso in 14 file per capitolo entra nella conoscenza di un Progetto Claude e le citazioni funzionano (prova di primo uso, 2026-12-21).

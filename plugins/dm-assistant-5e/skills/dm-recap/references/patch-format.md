@@ -1,6 +1,6 @@
 # Campaign file updates
 
-Claude cannot rewrite the files of a Claude Project by itself: the DM downloads the new versions and replaces the old ones. The output must make that quick and safe.
+Write the changed files where the campaign lives when you can: in place in a folder (Claude Code), or in the Claude Project, replacing the old version, when the app lets Claude add files to it. Otherwise the DM downloads the new versions and replaces the old ones. Either way the output must make the change quick to check and safe.
 
 ## Output structure
 
@@ -14,7 +14,7 @@ Claude cannot rewrite the files of a Claude Project by itself: the DM downloads 
    - 05_journal.md: + Session 3
    ```
 
-3. **Each changed file in full**, in its own code block or as a downloadable file, with the file name as title. Unchanged files are not repeated. When the files are on disk (Claude Code, a local folder), edit them in place instead: the change list is then the whole output.
+3. **Each changed file in full**, written where the campaign lives, replacing the old version, with the same name and folder. Then the change list is the whole output. Only when Claude cannot write there: give each changed file in full, in its own code block or as a downloadable file, with the file name as title. Unchanged files are never written or repeated.
 
 ## Rules
 

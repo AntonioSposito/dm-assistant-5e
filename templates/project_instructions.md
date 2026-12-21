@@ -20,5 +20,5 @@ Campaign file conventions:
 
 - `[DM SECRET]` applies from where it stands to the end of the line. For a secret spanning several lines, repeat the marker on each line.
 - Every entry in the campaign files cites the source it comes from, usually `[F01 §Session N]` or a page of a module.
-- The files change only through patches from dm-recap and dm-sources, uploaded by hand by the DM.
+- The files change only through dm-recap and dm-sources: Claude writes them to the Project when the app allows it and says what changed; otherwise the DM uploads them.
 - The DM may fill in the files in any language. Keep file names, headings and markers as they are: the skills' scripts rely on them.
