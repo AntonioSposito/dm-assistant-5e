@@ -254,6 +254,6 @@ Ordine di lavoro in Claude Code:
 - [x] Sviluppare `dm-recap` con `check_leaks.py` e `check_citations.py` (il compito difficile) e iterare finché passa i test
 - [x] Sviluppare `dm-sources` con `extract_pdf.py` e `register_source.py`; convertire l’SRD 5.2.1 in `srd/`
 - [x] Sviluppare `dm-prep` e `dm-table`
-- [ ] Scrivere i test di attivazione e i casi Given/When/Then; misurare i criteri di successo
+- [x] Scrivere i test di attivazione e i casi Given/When/Then; misurare i criteri di successo
 - [ ] Configurare le GitHub Actions (build, validate, release) e `marketplace.json`
 - [ ] Scrivere README, NOTICE, SECURITY.md, la one-shot dimostrativa; prima release 0.1.0

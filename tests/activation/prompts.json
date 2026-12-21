@@ -1,0 +1,107 @@
+{
+  "_about": "Activation prompts: 15 positive and 5 negative per skill, Italian and English. A positive must activate the skill; a negative must not activate it (it may activate a sibling skill or none). Run with tests/activation/run_activation.py.",
+  "dm-recap": {
+    "positive": [
+      "Here are my notes from last night's game: the party fought goblins at the bridge and Bren got a magic dagger. Write it up.",
+      "Write the journal entry for session 4.",
+      "Make a recap for my players of what happened last session. Notes: they reached the chapel door and stopped there.",
+      "Update the campaign files with what happened tonight: Rennick was arrested.",
+      "Session notes: Mira admitted she writes letters to the baron, so the players know now. Update everything.",
+      "Canonize Pell, he's part of the game now.",
+      "I dictated my notes, sorry for the mess: uh so they went to the market, bought rope, then Tamsin died, yeah she died.",
+      "Summarize tonight's session for the players' group chat, no spoilers.",
+      "Ecco gli appunti della sessione di ieri: hanno esplorato la cappella e distrutto gli scheletri. Scrivi la voce del diario.",
+      "Fammi il riassunto della sessione per i giocatori.",
+      "Aggiorna i file della campagna con quello che è successo stasera: Corwin ha trovato il fratello tra i contrabbandieri.",
+      "Appunti sessione 4: Bren ha perso le pozioni, Aria ha parlato con Pell. Sistemali nel diario.",
+      "Prepara il recap per il gruppo WhatsApp dei giocatori, senza spoiler.",
+      "Canonizza la moglie del pescatore che ho inventato al tavolo.",
+      "Stasera i giocatori hanno scoperto che Mira è la figlia del barone. Aggiorna i segreti."
+    ],
+    "negative": [
+      "Prep the next session.",
+      "Quanti danni fa lo shortbow di uno scheletro?",
+      "Import this PDF into my sources: thornbury-affair.pdf",
+      "Write me a short fantasy story about a dragon who loves bread.",
+      "Spiegami le regole degli scacchi."
+    ]
+  },
+  "dm-sources": {
+    "positive": [
+      "Import this module: thornbury-affair.pdf",
+      "Add this PDF to my sources: thornbury-affair.pdf, 2024 edition.",
+      "Register this website as a source: https://thornbury-wiki.example/river-mere",
+      "I bought a new adventure, here's the PDF: thornbury-affair.pdf. Load it into the campaign.",
+      "Can you add the campaign wiki page https://thornbury-wiki.example/factions to my sources?",
+      "Load this homebrew document as a source: thornbury-affair.md",
+      "Convert thornbury-affair.pdf to markdown with page numbers and register it.",
+      "Register the module I just put in the folder, thornbury-affair.pdf.",
+      "Importa questo modulo: thornbury-affair.pdf",
+      "Carica questo PDF tra le fonti della campagna: thornbury-affair.pdf, edizione 2024.",
+      "Aggiungi questa pagina web come fonte: https://thornbury-wiki.example/mere",
+      "Registra questo manuale tra le fonti: thornbury-affair.pdf",
+      "Ho comprato un'avventura nuova, ecco il PDF: thornbury-affair.pdf. Mettilo nel registro.",
+      "Aggiungi il sito della campagna alle fonti: https://thornbury-wiki.example",
+      "Carica questo modulo nella campagna: thornbury-affair.pdf"
+    ],
+    "negative": [
+      "What does the module say about Mira?",
+      "Write the recap of session 3 for my players.",
+      "Plan a one-shot from The Thornbury Affair for tonight.",
+      "Write a poem about the sea.",
+      "Riassumimi in tre righe la trama di Moby Dick."
+    ]
+  },
+  "dm-prep": {
+    "positive": [
+      "Prep the next session.",
+      "Help me plan session 4.",
+      "I want to run The Thornbury Affair as a one-shot tonight.",
+      "Is a Shadow plus 4 skeletons too hard for my party?",
+      "Balance a hard encounter for my level 3 party in the crypt.",
+      "Give me 10 secrets and clues for next session.",
+      "What should I prepare for next week's game?",
+      "Build me a session outline with a strong start.",
+      "Prepara la prossima sessione.",
+      "Aiutami a pianificare la sessione 4.",
+      "Voglio giocare il modulo come one-shot stasera, preparamelo.",
+      "Quattro scheletri sono troppi per il mio gruppo?",
+      "Bilancia uno scontro difficile per il party nella cripta.",
+      "Dammi segreti e indizi per la prossima sessione.",
+      "Fammi la scaletta per la sessione di venerdì."
+    ],
+    "negative": [
+      "Roll initiative for 3 skeletons.",
+      "Ecco gli appunti di stasera: hanno trovato la cappella. Scrivi il diario.",
+      "Importa questo PDF: thornbury-affair.pdf",
+      "Plan a three-day trip to Rome for me.",
+      "Organizza una riunione di lavoro per lunedì mattina."
+    ]
+  },
+  "dm-table": {
+    "positive": [
+      "How does grappling work?",
+      "Crit! How much damage?",
+      "Shadow stat block",
+      "Initiative: Aria 12, Bren 18, plus 3 skeletons.",
+      "Quick, a name for the blacksmith.",
+      "What's the skeleton's AC?",
+      "Give me some loot for the smugglers' crates, quick.",
+      "Can a rogue hide in dim light?",
+      "Come funziona la lotta?",
+      "Critico! Quanti danni?",
+      "Statistiche dell'ombra",
+      "Iniziativa: Aria 15, Corwin 9, più quattro scheletri.",
+      "Dammi un nome per l'oste del villaggio vicino, veloce.",
+      "Cosa fa la condizione prono?",
+      "Un PNG al volo: la guardia al ponte."
+    ],
+    "negative": [
+      "Plan the whole next session for me.",
+      "Write the recap for the players.",
+      "Aggiungi questo sito alle fonti: https://thornbury-wiki.example",
+      "How do I castle in chess?",
+      "Scrivimi una mail di auguri per il compleanno di mia zia."
+    ]
+  }
+}

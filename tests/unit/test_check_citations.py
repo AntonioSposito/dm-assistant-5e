@@ -46,9 +46,16 @@ class CheckCitations(unittest.TestCase):
     def test_unknown_ids_against_registry(self):
         registry = "| ID | Type |\n| --- | --- |\n| F00 | PDF |\n| F01 | Notes |\n| F02 | PDF |\n"
         known = cc.registry_ids(registry)
-        self.assertEqual(known, {"F00", "F01", "F02"})
+        self.assertEqual(known, {"F00": "PDF", "F01": "Notes", "F02": "PDF"})
         text = "Rennick lies. [F02 p.7]\n\nMira owes. [F04 §Session 1] [F01 §Session 1]\n"
         self.assertEqual(cc.unknown_ids(text, known), [(3, "F04")])
+
+    def test_pdf_citation_needs_a_page(self):
+        known = {"F01": "Notes", "F02": "PDF"}
+        text = ("[F02 p.11] [F02 p.2\u20133] [F02 pp. 4-5] [F02 p.iv] [F01 \u00a7Session 1] [F04 \u00a7X]\n"
+                "[F02 \u00a7Encounter] [F02 p.?] [F02]\n")
+        self.assertEqual(cc.pageless(text, known),
+                         [(2, "[F02 \u00a7Encounter]"), (2, "[F02 p.?]"), (2, "[F02]")])
 
 
 if __name__ == "__main__":

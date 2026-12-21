@@ -15,7 +15,7 @@ What Claude does after, only where needed:
 
 - **Leave the text as extracted.** Do not rewrite, summarise or "improve" it, even when it reads badly. Report garbled pages instead.
 - **Never move or remove `<!-- p.N -->` lines**: citations depend on them.
-- **Headings without bookmarks.** If the PDF had no bookmarks and the source is short (up to about 50 pages), add `##` headings for chapters and major sections, using the titles printed in the text.
+- **Headings without bookmarks.** If the source is short (up to about 50 pages), turn every section title printed in the text that has no bookmark into a heading: `##` for chapters, `###` for sections inside a chapter. Use the printed titles only.
 - **Stat blocks.** For short sources, rewrite stat blocks in the layout of `statblock-format.md`, keeping every value as printed. For long sources leave them as extracted: dm-table formats a stat block when it shows it.
 
 Edit files with code (search and replace on exact strings), not by retyping the whole file.

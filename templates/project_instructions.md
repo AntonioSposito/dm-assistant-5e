@@ -9,7 +9,7 @@ This Project is the memory of the CAMPAIGN NAME campaign. The working method liv
 Rules:
 
 1. Use only the sources in the `00_sources.md` registry and the campaign files in this Project. Never fill gaps from memory.
-2. Every claim cites its source: `[Fxx p.N]` for PDFs, `[Fxx §Section title]` for web pages and markdown. Invented content is marked `[INVENTED]`.
+2. Every claim cites its source: `[Fxx p.N]` for PDFs, `[Fxx §Section title]` for web pages and notes. A PDF converted to markdown is cited by page, from its `<!-- p.N -->` lines. Invented content is marked `[INVENTED]`.
 3. If information is missing, answer "Not in loaded sources" and name the source that would contain it.
 4. On conflicting sources, show both versions and apply the one with the highest priority in the registry. The session journal `05_journal.md` (F01) always wins.
 5. Content marked `[DM SECRET]` never appears in text meant for players.

@@ -33,3 +33,43 @@ Each case ran in a fresh copy of a test folder: the four built skills in `.claud
 Fixes made from these runs: `player-recap-style.md` (open questions only from the notes), `patch-format.md` and dm-recap SKILL.md (edit files in place when on disk), fixture `03_places_factions.md` (three claims not in the module, found by dm-table in S5), expectations of P2 and S3 in the case files.
 
 Not yet measured: activation prompts (15 positive and 5 negative per skill), repetition consistency, first use by a new user. These belong to work order step 6.
+
+## 2026-12-20 — step 6: activation and consistency
+
+Runners: `tests/activation/run_activation.py` (activation, sessions stop after 4 turns) and the case runner used above. Model: Opus 5.5.
+
+### Activation
+
+80 prompts (15 positive and 5 negative per skill, Italian and English) in `tests/activation/prompts.json`; per-prompt results in `tests/activation/results.md`.
+
+| Skill | Positives activating | Negatives activating |
+| --- | --- | --- |
+| dm-recap | 15/15 | 0/5 |
+| dm-sources | 15/15 | 0/5 |
+| dm-prep | 15/15 | 0/5 |
+| dm-table | 14/15 | 0/5 |
+
+Every negative that belongs to a sibling skill activated that sibling; the out-of-scope ones (a story, chess, a trip, an email) activated none. The one miss, a walk-on NPC asked in Italian, activated dm-table in 3 of 3 reruns after the description named walk-on NPCs.
+
+### Consistency
+
+Each prompt repeated 3 times in a fresh folder; reruns after a fix are counted separately.
+
+| Case | Runs | Result | Notes |
+| --- | --- | --- | --- |
+| R1 journal entry | 3 | same structure | same fields in the same order; Mira's reaction always on a `[DM SECRET]` line; Pell always `[INVENTED]` |
+| P1 next session | 3 | same structure | same sections (one run adds "Ending hooks"); 10 secrets and clues each time; citation check passed in all |
+| T3 stat block | 3 + 5 after fix | same after fix | layout always the same; module citation was `[F02 §Crypt]` in 2 of 3 runs; after the fix 5 of 5 cite `[F02 p.12]` |
+| S1 PDF import | 3 + 3 after fix | same after fix | headings varied (3 bookmark headings only, or all printed section titles); after the fix 3 of 3 give the same headings |
+| P5 table question | 2 + 4 after fixes | same after fixes | `[F02 §Encounter]` and `[F02 p.?]` before; after the fixes 4 of 4 cite the module by page or not at all |
+| P1 after fixes | 1 | pass | citation check with the stricter rule passed |
+
+### Fixes made in step 6
+
+- `shared/grounding-rules.md`: a source registered as PDF is cited by page even when its file is markdown; search with `<!-- p\.` in the pattern to see the page; never write a citation without page or section. Same note in `templates/project_instructions.md`.
+- `check_citations.py --registry`: also flags citations of PDF sources without a page (`[F02 §Encounter]`, `[F02 p.?]`, `[F02]`); test added.
+- `markdown-normalization.md`: short sources get a heading for every printed section title, not only where bookmarks are missing.
+- dm-table description: names walk-on NPCs (a guard, an innkeeper).
+- `run_activation.py`: a session stopped by a usage limit or an expired login counts as an error, not as "no skill"; tests added.
+
+Not measured: first use by a new user (needs the demo one-shot, step 8).
