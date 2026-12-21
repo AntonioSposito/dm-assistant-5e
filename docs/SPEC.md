@@ -256,4 +256,4 @@ Ordine di lavoro in Claude Code:
 - [x] Sviluppare `dm-prep` e `dm-table`
 - [x] Scrivere i test di attivazione e i casi Given/When/Then; misurare i criteri di successo
 - [x] Configurare le GitHub Actions (build, validate, release) e `marketplace.json`
-- [ ] Scrivere README, NOTICE, SECURITY.md, la one-shot dimostrativa; prima release 0.1.0
+- [ ] Scrivere README, NOTICE, SECURITY.md, la one-shot dimostrativa; prima release 0.1.0 (documenti e one-shot fatti; restano screenshot, prova di primo uso e release)

@@ -1,0 +1,66 @@
+# DM Assistant 5E
+
+Skills that help a game master run a 5E compatible campaign with Claude, grounded in the game master's own books and notes. Every answer cites the page or section it comes from, says "Not in loaded sources" instead of guessing, and keeps secrets out of what the players read.
+
+## What it does
+
+The four skills follow the life of a campaign:
+
+1. **Import your sources** (`dm-sources`). Turn your purchased PDFs, campaign web pages and homebrew documents into markdown with page markers, and list them in a source registry with a priority each.
+2. **Prepare the session** (`dm-prep`). Get an outline for the next session: strong start, scenes, secrets and clues, NPCs, locations, encounters checked against the XP budget. Or turn a module into a one-shot adapted to your party. Every line is cited.
+3. **Run the table** (`dm-table`). Ask during play and get a short answer you can read on a phone: a rule with its page, a stat block, a quick NPC, a name, some loot. Invented content is marked `[INVENTED]` and listed for later.
+4. **Recap** (`dm-recap`). Paste your session notes, even messy or dictated, and get the journal entry, the updates to your campaign files and a recap for the players. A check makes sure no `[DM SECRET]` reaches the player recap.
+
+The campaign itself lives in a Claude Project (or a folder): a few markdown files for the party, NPCs, places, plots and secrets, and the session journal. The skills read them; they change only when you upload the patches the skills propose.
+
+## Install
+
+### Claude apps (claude.ai, desktop)
+
+1. Turn on code execution: **Settings > Capabilities**, enable **Code execution and file creation** (called **Create and edit files** in newer layouts). On Enterprise plans an owner enables it, and skills, for the organization.
+2. Download the four zips from the [latest release](https://github.com/AntonioSposito/dm-assistant-5e/releases/latest): `dm-sources`, `dm-prep`, `dm-table`, `dm-recap`. Optionally check them against `SHA256SUMS`.
+3. Upload each zip: **Plugins** in the sidebar, **Add**, **Upload plugin**. If your sidebar shows **Customize** instead: **Customize > Skills**, **+**, **Create skill**, **Upload a skill**.
+
+### Claude Code
+
+```
+/plugin marketplace add AntonioSposito/dm-assistant-5e
+/plugin install dm-assistant-5e@dm-assistant-5e
+```
+
+### Other agents
+
+The skills follow the open [Agent Skills](https://agentskills.io) format. Copy the folders in [`plugins/dm-assistant-5e/skills/`](plugins/dm-assistant-5e/skills) into your agent's skills directory. The scripts need Python 3; `extract_pdf.py` also needs `pip install pypdf`.
+
+## Set up a campaign
+
+1. Create a Claude Project for the campaign (or a folder, in Claude Code).
+2. Paste the text of [`templates/project_instructions.md`](templates/project_instructions.md) into the Project instructions, with your campaign's name.
+3. Upload the campaign files from [`templates/`](templates): `00_bible.md`, `00_sources.md`, `01_party.md` to `06_house_rules.md`. Fill them in, in any language, or let the skills fill them over time.
+4. Load the SRD as source F00: upload the files in [`srd/`](srd) to the Project. The registry template already lists it.
+5. Add your own books and pages with `dm-sources`: "Import this PDF as a source."
+
+## Try it
+
+[`examples/the-silent-mill.md`](examples/the-silent-mill.md) is a short one-shot for four level 1 characters that uses only the SRD. Upload it to the Project with the SRD, then try:
+
+- "Import the-silent-mill.md as a homebrew source, priority 2."
+- "Prepare The Silent Mill for my four level 1 players: outline, encounters checked against the budget."
+- "Stats of the Goblin Boss?" and "Quick name for the Willow Inn's innkeeper."
+- Paste [`examples/session-notes.md`](examples/session-notes.md): "Here are my notes from session 1, make the recap."
+
+Claude answers in the language you write in.
+
+## Your material stays yours
+
+Purchased PDFs, their conversions, web copies and your campaign files are for your personal use, in your own Project or folder. They are never added to this repository. Only the SRD, which is licensed for redistribution, ships with it.
+
+## Security
+
+See [SECURITY.md](SECURITY.md): what each script reads and writes, how the skills treat text addressed to an AI inside sources, and how to report a vulnerability.
+
+## License
+
+Code and project texts: [MIT](LICENSE). The SRD in `srd/` is licensed under CC-BY-4.0, see [NOTICE](NOTICE).
+
+This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
