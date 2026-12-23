@@ -5,7 +5,7 @@ license: MIT
 compatibility: Reads the campaign files and sources of a Claude Project or of a local folder. Code execution (Python 3, standard library) is used for dice rolls and for the optional citation check.
 metadata:
   author: Antonio Sposito
-  version: 0.1.3
+  version: 0.1.4
   category: tabletop-rpg
   tags: game-master, at-the-table, rules-lookup, initiative, 5e-compatible
 ---

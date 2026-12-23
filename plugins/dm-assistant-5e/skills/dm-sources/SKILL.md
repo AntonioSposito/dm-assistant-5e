@@ -6,7 +6,7 @@ compatibility: Needs code execution with Python 3 and the pypdf package for PDFs
 allowed-tools: Bash(python scripts/extract_pdf.py:*) Bash(python scripts/register_source.py:*) Read Write WebFetch
 metadata:
   author: Antonio Sposito
-  version: 0.1.3
+  version: 0.1.4
   category: tabletop-rpg
   tags: game-master, sources, pdf-import, 5e-compatible
 ---

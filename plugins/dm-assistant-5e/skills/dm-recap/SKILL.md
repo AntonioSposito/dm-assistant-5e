@@ -5,7 +5,7 @@ license: MIT
 compatibility: Needs code execution with Python 3 (standard library only) to run the check scripts. Reads the campaign files of a Claude Project or of a local folder.
 metadata:
   author: Antonio Sposito
-  version: 0.1.3
+  version: 0.1.4
   category: tabletop-rpg
   tags: game-master, session-recap, campaign-journal, 5e-compatible
 ---
