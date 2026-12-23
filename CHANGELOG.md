@@ -2,6 +2,13 @@
 
 All notable changes to this project are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+Fewer answers that cite the right passage but misreport it.
+
+- Grounding rule 8: read cited sections in full, search each person, item and place under all its names, never narrow or widen what the text says. Also in the Project instructions template: existing Projects need it pasted into their instructions by hand.
+- dm-table answers questions about the story and the module (what the party needs, who has an item, why), with its own layout.
+
 ## [0.1.3] - 2026-12-21
 
 Claude writes the campaign files itself where it can.

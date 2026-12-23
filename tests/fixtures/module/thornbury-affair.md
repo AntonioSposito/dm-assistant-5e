@@ -39,6 +39,7 @@ The patrol ledger in his desk shows no patrols at the docks for months (DC 13 In
 <!-- p.8 -->
 ## The Ashen Hand
 A band of a dozen smugglers led by Harl Greave. Their sign is an ash-grey hand. They use the Sunken Chapel as a store and enter it through a tunnel behind the mill wheel.
+Harl runs the band with his sister Sella and the boatman Dace. The three leaders always keep their grey seals, the baron's tokens of payment, on their person.
 Clock: "The Ashen Hand moves the goods", 6 segments. When it fills, the smugglers empty the chapel and leave Thornbury.
 
 <!-- p.9 -->
@@ -50,6 +51,7 @@ She knows the Sunken Chapel can be entered through a tunnel behind the mill whee
 ## The Mill
 The mill stands on the mill race, 10 feet wide. Crossing it by jumping requires a DC 12 Strength (Athletics) check; a creature that fails falls in and takes 1d6 Bludgeoning damage.
 Behind the wheel, a tunnel leads 200 feet underground to the chapel door, carved with an ash-grey hand.
+Dace keeps watch at the wheel at night. Caught alone, he gives up his seal to be let go.
 
 <!-- p.11 -->
 ## The Sunken Chapel
@@ -63,4 +65,4 @@ The Lantern sheds bright light in a 30-foot radius and dim light for an addition
 
 <!-- p.13 -->
 ## Conclusion
-If the characters expose Rennick, the town council replaces him. If they take the Lantern, the baron's steward offers 500 gp for it.
+If the characters expose Rennick, the town council replaces him. Harl Greave's grey seal, shown to the council, proves that the baron pays the smugglers; any grey seal will do. If they take the Lantern, the baron's steward offers 500 gp for it.

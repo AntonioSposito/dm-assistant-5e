@@ -96,3 +96,15 @@ Limit: the tester knew the project. A run by a DM who has never seen it is still
 PDF import in claude.ai: `import pypdf` works in the code execution environment. A 13-page test PDF with bookmarks (built from the Thornbury fixture), attached to a chat in the Project, was imported by dm-sources as F03, type PDF, priority 2, cited by page (`[F03 p.11]`), with the markdown copy and the updated registry returned for upload.
 
 Claude Code install from the marketplace: `claude plugin marketplace add AntonioSposito/dm-assistant-5e` and `claude plugin install dm-assistant-5e@dm-assistant-5e` worked. In a folder with the campaign files and synced claude.ai plugins turned off, "Stats of the Goblin Boss?" loaded `dm-assistant-5e:dm-table` and returned the full SRD stat block cited `[F00 p.290]`. The demo module was not in the registry, so the skill named it without citing it and suggested registering it with dm-sources, as the grounding rules require.
+
+## 2026-12-23: story questions (grounding rule 8, dm-table case 4)
+
+One headless run on the uncommitted build after 0.1.3, fresh fixture folder, model Opus 5.5.
+
+| Case | Skill activated | Result | Notes |
+| --- | --- | --- | --- |
+| T7 story question, several holders | dm-table | pass | all three holders named [F02 p.8]; any seal will do [F02 p.13]; Dace gives his up at the mill [F02 p.10] |
+
+Beyond the source: "take the seals with them" when the clock fills is an inference; [F02 p.8] only says the smugglers leave Thornbury. The answer also added a closing paragraph on two unrelated clues.
+
+Limits: one run, and the previous version was not run on T7, so this does not show that the fix caused the pass. The fixture module is short and was read whole: partial reading of a long source, part of the original error, is not reproduced.

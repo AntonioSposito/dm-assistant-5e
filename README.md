@@ -47,7 +47,7 @@ The four skills follow the life of a campaign:
 
 1. **Import your sources** (`dm-sources`). Turn your purchased PDFs, campaign web pages and homebrew documents into markdown with page markers, and list them in a source registry with a priority each.
 2. **Prepare the session** (`dm-prep`). Get an outline for the next session: strong start, scenes, secrets and clues, NPCs, locations, encounters checked against the XP budget. Or turn a module into a one-shot adapted to your party. Every line is cited.
-3. **Run the table** (`dm-table`). Ask during play and get a short answer you can read on a phone: a rule with its page, a stat block, a quick NPC, a name, some loot. Invented content is marked `[INVENTED]` and listed for later.
+3. **Run the table** (`dm-table`). Ask during play and get a short answer you can read on a phone: a rule with its page, a stat block, a point of the plot, a quick NPC, a name, some loot. Invented content is marked `[INVENTED]` and listed for later.
 4. **Recap** (`dm-recap`). Paste your session notes, even messy or dictated, and get the journal entry, the updates to your campaign files and a recap for the players. A check makes sure no `[DM SECRET]` reaches the player recap.
 
 ### See it

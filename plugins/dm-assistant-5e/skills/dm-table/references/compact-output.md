@@ -14,6 +14,19 @@ Sneak Attack dice follow the same rule. [F01 §Session 0]
 - Line 2: citations; official vs house rule when both exist.
 - Up to 3 more lines, only if needed.
 
+## Story answer
+
+```markdown
+**Three paths lead to the Sunken Chapel.** [F02 p.2]
+- The watch house ledger, in Captain Rennick's desk [F02 p.7]
+- Old Tamsin, if the characters earn her trust [F02 p.9]
+- The boats seen at night near the mill [F02 p.2]
+```
+
+- Line 1, bold: the answer to the question asked.
+- Then one line per thing, person or alternative, at most 6, each cited.
+- If it corrects an earlier answer, line 1 says what was wrong.
+
 ## Stat block
 
 ```markdown

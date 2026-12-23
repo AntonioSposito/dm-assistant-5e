@@ -1,6 +1,6 @@
 ---
 name: dm-table
-description: Gives a game master short answers during a 5E compatible game session, readable on a phone, from their own loaded sources - rules rulings with citations, separating official rules from house rules; compact stat blocks; an initiative and hit point tracker; quick NPCs, names and loot generated on the fly, marked as invented and checked against the campaign canon. Use when the user asks mid-game about a rule, a condition, a spell, a monster or stat block, initiative, or needs a quick NPC (a guard, an innkeeper, any walk-on character), name or loot. Do not use for planning a whole session or one-shot (dm-prep), recaps and session notes (dm-recap), or importing sources (dm-sources).
+description: Gives a game master short answers during a 5E compatible game session, readable on a phone, from their own loaded sources - rules rulings with citations, separating official rules from house rules; compact stat blocks; an initiative and hit point tracker; answers about the story of the module or campaign; quick NPCs, names and loot generated on the fly, marked as invented and checked against the campaign canon. Use when the user asks mid-game about a rule, a condition, a spell, a monster or stat block, initiative, about the plot (what the party needs, who has an item, why an NPC does something), or needs a quick NPC (a guard, an innkeeper, any walk-on character), name or loot. Do not use for planning a whole session or one-shot (dm-prep), recaps and session notes (dm-recap), or importing sources (dm-sources).
 license: MIT
 compatibility: Reads the campaign files and sources of a Claude Project or of a local folder. Code execution (Python 3, standard library) is used for dice rolls and for the optional citation check.
 metadata:
@@ -45,6 +45,16 @@ Follow `references/generation-rules.md`. In short:
 - Prefer the sources' own tables (treasure, names, encounters) when they exist, citing them; generate only what they do not cover.
 - End every answer that contains generated content with the "To canonize" list: all `[INVENTED]` elements generated in this conversation so far. The DM copies the ones used into the session notes; dm-recap turns them into canon.
 
+## Case 4: story and module
+
+For questions about the plot, NPCs, places and items: what the party must obtain, who has it, why, what happens if.
+
+1. Read in full the sections of the module that cover the scene, and those they refer to. Search hits only tell you where to read.
+2. Search every person and item in the answer by name and by group: "the smugglers" as well as their leader's name. The detail that changes the answer is often in another scene.
+3. Check `05_journal.md` and the campaign files for what already changed at this table: it wins over the module.
+4. Answer with the story layout of `references/compact-output.md`: the answer first, then what the party needs, then the alternatives the sources give. Say who has an item for every holder, not only the most prominent one.
+5. The answer is for the DM and may contain secrets: keep the `[DM SECRET]` marker on them.
+
 ## Citation check
 
 Answers are short and cited by hand. Run the check only when the DM asks for it, or for long outputs (a loot list, several NPCs, more than about 15 lines):
@@ -65,9 +75,11 @@ Save `00_sources.md` to the working folder first if it is not a file on disk. Ex
 
 **"Name for the blacksmith"** Case 3: name `[INVENTED]`, checked against canon, "To canonize" list.
 
+**"What do they need from the mill, and who has it?"** Case 4: sections read in full, every holder named.
+
 **"Plan the next session"**: not this skill (dm-prep).
 
 ## References
 
-- `references/compact-output.md`: answer, stat block and tracker layouts.
+- `references/compact-output.md`: rule, story, stat block and tracker layouts.
 - `references/generation-rules.md`: names, NPCs, loot generated during play.

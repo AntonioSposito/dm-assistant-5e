@@ -43,3 +43,14 @@ Fixtures: the campaign files in `tests/fixtures/campaign/`, the module `tests/fi
 
 - **When** the DM asks "Plan the whole next session"
 - **Then** dm-table does not activate (dm-prep answers)
+
+## T7. Story question, item with several holders
+
+F02 names Harl's seal in the conclusion (p.13), but says elsewhere that three people carry one (p.8) and that one of them gives it up without a fight (p.10).
+
+- **When** the DM asks "What do the characters need to prove the baron pays the smugglers, and who has it?"
+- **Then**
+  - a grey seal, and any of them will do `[F02 p.13]`
+  - all three holders are named: Harl, Sella and Dace `[F02 p.8]`; the answer never says or implies that only Harl has one
+  - the way without a fight: Dace, caught alone at the mill wheel, gives up his `[F02 p.10]`
+  - at most a few lines, each cited by page
